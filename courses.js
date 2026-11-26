@@ -5,7 +5,7 @@
 
 var SHOP = {
   // Current Udemy coupon code – appended to every course link
-  coupon: "LINK-2026-10",
+  coupon: "LINK-2026-11",
 
   // Coupon price
   price: 12.99,
