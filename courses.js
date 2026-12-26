@@ -40,7 +40,7 @@ var SHOP = {
     { id: "virtualization", label: "Virtualization", hint: "Proxmox · Hyper-V" },
     { id: "automation", label: "Automation & DevOps", hint: "Ansible · Terraform · AWX" },
     { id: "ai", label: "AI", hint: "Claude Code · Codex · Copilot · local LLMs" },
-    { id: "network", label: "Network & Security", hint: "FortiGate · Linux Security" },
+    { id: "network", label: "Network & Security", hint: "FortiGate · Jira · Linux Security" },
     { id: "windows", label: "Windows & Microsoft", hint: "Server · PowerShell · Hyper-V" },
     { id: "linux", label: "Linux", hint: "LFCS · Security · Administration" }
   ],
@@ -58,6 +58,11 @@ var SHOP = {
      listPrice  optional: differing anchor price */
   // Reihenfolge: neue Kurse zuerst, dann Gratis, dann nach Verkaeufen (Stand 10/2026)
   courses: [
+    {
+      slug: "jira-confluence-course",
+      title: "Jira & Confluence – Atlassian Hands-On Course",
+      img: "jira-confluence-thumbnail-en-sq.png", cats: ["network"], isNew: true
+    },
     {
       slug: "github-copilot-masterclass-agents-cli-mcp-gh-300",
       title: "GitHub Copilot Masterclass: Agents, CLI, MCP & GH-300",
