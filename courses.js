@@ -5,7 +5,7 @@
 
 var SHOP = {
   // Current Udemy coupon code – appended to every course link
-  coupon: "LINK-2026-11",
+  coupon: "LINK-2026-12",
 
   // Coupon price
   price: 12.99,
@@ -39,10 +39,10 @@ var SHOP = {
   categories: [
     { id: "virtualization", label: "Virtualization", hint: "Proxmox · Hyper-V" },
     { id: "automation", label: "Automation & DevOps", hint: "Ansible · Terraform · AWX" },
-    { id: "ai", label: "AI", hint: "Claude Code · Codex · local LLMs" },
+    { id: "ai", label: "AI", hint: "Claude Code · Codex · Copilot · local LLMs" },
     { id: "network", label: "Network & Security", hint: "FortiGate · Linux Security" },
     { id: "windows", label: "Windows & Microsoft", hint: "Server · PowerShell · Hyper-V" },
-    { id: "linux", label: "Linux", hint: "Security · Administration" }
+    { id: "linux", label: "Linux", hint: "LFCS · Security · Administration" }
   ],
 
   /* Fields per course:
@@ -58,6 +58,16 @@ var SHOP = {
      listPrice  optional: differing anchor price */
   // Reihenfolge: neue Kurse zuerst, dann Gratis, dann nach Verkaeufen (Stand 10/2026)
   courses: [
+    {
+      slug: "github-copilot-masterclass-agents-cli-mcp-gh-300",
+      title: "GitHub Copilot Masterclass: Agents, CLI, MCP & GH-300",
+      img: "github-copilot-masterclass-sq.png", cats: ["ai"], isNew: true
+    },
+    {
+      slug: "lfcs-admin",
+      title: "LFCS: Linux Foundation Certified System Administrator",
+      img: "lfcs-thumbnail-en-sq.png", cats: ["linux"], isNew: true
+    },
     {
       slug: "local-ai",
       title: "Local AI with Ollama & Open WebUI: Run Your Own Private AI",
